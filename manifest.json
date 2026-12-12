@@ -1,0 +1,33 @@
+{
+ "format": 1,
+ "patches": [
+  {
+   "build": "27323675",
+   "url": "patches/27323675.zip",
+   "sha256": "2A1408A2E8D72A555CAD40CABE9FB5EC21671808D0B7EC76C6E5F180FC4FBE0F",
+   "size": 9157301,
+   "files": [
+    {
+     "path": "Shroom and Gloom_Data/resources.assets",
+     "orig": "DA7AE3B836C276A74DBD853703E3F10F693BDC39370F6D8B53178E6A4745270B",
+     "patched": "88BBAE555F4DF5335F899311E98AFB592E12A5D52C804CC607E2F99F41462875"
+    },
+    {
+     "path": "Shroom and Gloom_Data/sharedassets0.assets",
+     "orig": "99035C1295CCF48CFCBB3498C229387C41F126730B12F3CC1216C61AB0D82006",
+     "patched": "5AFEC15C303223B5E3E6CF67DCDA5154519FBAD3861CE0C2C20794E3C1E105A2"
+    },
+    {
+     "path": "Shroom and Gloom_Data/StreamingAssets/aa/catalog.json",
+     "orig": "F279F8A4F8E9419D3852ECC6D981B26D0FE8E7ADD58F40B838BB6ABB17D312AD",
+     "patched": "A65C02E325F1E7B477ED51435B55CEA740D801FF344DF4C03E4BA506C1ECAC24"
+    },
+    {
+     "path": "Shroom and Gloom_Data/StreamingAssets/aa/StandaloneWindows64/localization-string-tables-english(en)_assets_all.bundle",
+     "orig": "BA83FB9619AF5DD50635DF63E6A9CC853BE1DCA49562D5F9A3F941A072ADDDAD",
+     "patched": "13F97FC5C704B3E58FE9820EF4BAD42A381BC98A87996CB8B9050D4ACE6D817B"
+    }
+   ]
+  }
+ ]
+}
