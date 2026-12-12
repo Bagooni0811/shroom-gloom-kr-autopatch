@@ -8,8 +8,8 @@
 
 ## 사용법
 1. 설치기(`ShroomGloomKR-Installer.exe`)로 한 번 설치합니다.
-2. 설치가 끝나면 클립보드에 복사되는 아래 문구를
-   Steam 라이브러리 → Shroom and Gloom 우클릭 → 속성 → 일반 → **실행 옵션**에 붙여 넣습니다.
+2. 설치기가 Steam 실행 옵션에 자동 패치 프로그램을 등록합니다(Steam이 켜져 있으면 물어본 뒤 잠깐 껐다 켭니다).
+   직접 넣으려면 Steam 라이브러리 → Shroom and Gloom 우클릭 → 속성 → 일반 → **실행 옵션**에:
    ```
    "<게임 폴더>\ShroomGloomKR-AutoPatch.exe" %command%
    ```
